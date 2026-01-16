@@ -11,6 +11,18 @@ Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Cifrul +n", "Cifrul +n", "{
 EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Cifrul_n", "Cifrul_n\Cifrul_n.csproj", "{CEAE37F7-C1F2-4585-AF84-2149FA9CA5BB}"
 EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Substitutie monoalfabetica", "Substitutie monoalfabetica", "{C4CCC489-A9ED-44A6-AD25-F2F49716B265}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Substitutie monoalfabetica", "Substitutie monoalfabetica\Substitutie monoalfabetica.csproj", "{E049656A-DBFF-44AE-B172-569B5D7EE7DC}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Substitutia polialfabetica", "Substitutia polialfabetica", "{63123561-ACD1-4BEC-A9AE-6FB5EFB9F61A}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Substitutia polialfabetica", "Substitutia polialfabetica\Substitutia polialfabetica.csproj", "{7E4D5AA1-0611-4591-B534-3DC62332D119}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Cifrul Playfair", "Cifrul Playfair", "{3073D0E4-751C-435E-91BA-D0591F6B6E11}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Cifrul Playfair", "Cifrul Playfair\Cifrul Playfair.csproj", "{4589DBD0-8E9C-46D2-B1B2-72257803D9F1}"
+EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
 		Debug|Any CPU = Debug|Any CPU
@@ -25,6 +37,18 @@ Global
 		{CEAE37F7-C1F2-4585-AF84-2149FA9CA5BB}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{CEAE37F7-C1F2-4585-AF84-2149FA9CA5BB}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{CEAE37F7-C1F2-4585-AF84-2149FA9CA5BB}.Release|Any CPU.Build.0 = Release|Any CPU
+		{E049656A-DBFF-44AE-B172-569B5D7EE7DC}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{E049656A-DBFF-44AE-B172-569B5D7EE7DC}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{E049656A-DBFF-44AE-B172-569B5D7EE7DC}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{E049656A-DBFF-44AE-B172-569B5D7EE7DC}.Release|Any CPU.Build.0 = Release|Any CPU
+		{7E4D5AA1-0611-4591-B534-3DC62332D119}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{7E4D5AA1-0611-4591-B534-3DC62332D119}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{7E4D5AA1-0611-4591-B534-3DC62332D119}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{7E4D5AA1-0611-4591-B534-3DC62332D119}.Release|Any CPU.Build.0 = Release|Any CPU
+		{4589DBD0-8E9C-46D2-B1B2-72257803D9F1}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{4589DBD0-8E9C-46D2-B1B2-72257803D9F1}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{4589DBD0-8E9C-46D2-B1B2-72257803D9F1}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{4589DBD0-8E9C-46D2-B1B2-72257803D9F1}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE
@@ -32,6 +56,9 @@ Global
 	GlobalSection(NestedProjects) = preSolution
 		{FB76FD6B-D76F-49B9-BB91-999CE2C91E3D} = {02EA681E-C7D8-13C7-8484-4AC65E1B71E8}
 		{CEAE37F7-C1F2-4585-AF84-2149FA9CA5BB} = {53387A97-9477-4809-A322-7E0F6066FF54}
+		{E049656A-DBFF-44AE-B172-569B5D7EE7DC} = {C4CCC489-A9ED-44A6-AD25-F2F49716B265}
+		{7E4D5AA1-0611-4591-B534-3DC62332D119} = {63123561-ACD1-4BEC-A9AE-6FB5EFB9F61A}
+		{4589DBD0-8E9C-46D2-B1B2-72257803D9F1} = {3073D0E4-751C-435E-91BA-D0591F6B6E11}
 	EndGlobalSection
 	GlobalSection(ExtensibilityGlobals) = postSolution
 		SolutionGuid = {D2884E00-CA36-4C01-9A40-8050CC3077A5}
